@@ -1,0 +1,11 @@
+{
+  "duration_minutes": 60.0,
+  "replicates": 50,
+  "seed": 42,
+  "workers": 2,
+  "background_rate_per_minute_per_link": 8,
+  "background_links": 10,
+  "test_route": "n11 to n111",
+  "test_interval_seconds": 300.0,
+  "step_seconds": 0.1
+}

@@ -1,0 +1,6 @@
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+/admission_priority_24h_50runs_20261205/booking_events.csv
